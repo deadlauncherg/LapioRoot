@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-# Switch to root
+# --- STEP 1: Switch to root if needed ---
 if [ "$EUID" -ne 0 ]; then
     echo "Switching to root..."
     sudo su -c "bash $0"
@@ -11,12 +11,12 @@ fi
 echo "[1/8] Updating system..."
 apt update -y && apt upgrade -y
 
-echo "[2/8] Installing Docker and Docker Compose..."
-apt install -y docker.io docker-compose curl
+echo "[2/8] Installing Docker + Docker Compose..."
+apt install -y docker.io docker-compose curl git
 
-echo "[3/8] Cloning your forked Pterodactyl Panel..."
+echo "[3/8] Cloning your Pterodactyl fork..."
 if [ ! -d "docker-pterodactyl-panel" ]; then
-    git clone https://github.com/lapiogamer/sandbox-panel docker-pterodactyl-panel
+    git clone https://github.com/deadlauncherg/sandbox-panel docker-pterodactyl-panel
 fi
 cd docker-pterodactyl-panel
 
@@ -48,4 +48,4 @@ apt install -y ngrok
 echo "[8/8] Installing and running sshx..."
 curl -sSf https://sshx.io/get | sh -s run
 
-echo "✅ Setup complete!"
+echo "✅ All setup finished!"
