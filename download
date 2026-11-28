@@ -1,0 +1,5 @@
+.data/
+*.log
+*.tar
+*.tar.xz
+*.tar.gz

@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: lapioplays-freeroot
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    disk:
+      name: lapioplays-rootfs
+      mountPath: /data
+      sizeGB: 10
