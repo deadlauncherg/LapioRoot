@@ -1,12 +1,12 @@
-# LapioPlays-FreeRoot
+# LapioRoot
 
-A portable Debian/Ubuntu userspace launcher for Linux, powered by PRoot. It is not tied to Render or any single hosting provider.
+A portable Debian/Ubuntu userspace launcher for Linux, powered by PRoot.
 
 ## Quick start (Linux)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/LapioPlays-FreeRoot.git
-cd LapioPlays-FreeRoot
+git clone https://github.com/deadlauncherg/LapioRoot
+cd LapioRoot
 bash install.sh
 ```
 
