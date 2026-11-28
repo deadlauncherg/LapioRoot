@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+.lapioplays/
+rootfs/
+bin/proot
